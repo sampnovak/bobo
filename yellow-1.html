@@ -32,7 +32,6 @@
     <nav class="nav" id="nav" aria-label="Main">
       <a href="index.html">Home</a>
       <a href="yellow-1.html" class="active" aria-current="page">Yellow 1</a>
-      <a href="parts.html">Parts Bin</a>
       <a href="story.html">Garage Log</a>
       <a href="samples.html" class="cta">Get Samples</a>
     </nav>
@@ -43,12 +42,12 @@
   <section class="page-hero">
     <div class="wrap">
       <p class="crumbs"><a href="index.html">Home</a> / Yellow 1</p>
-      <div class="status-pill"><span class="dot"></span>In development — silicon bring-up</div>
+      <div class="status-pill"><span class="dot"></span>In development — mask synthesis</div>
       <h1>Yellow 1</h1>
       <p class="lede">Our next microcontroller: four RISC-V cores, three TPUs, 16 MB of RAM, 30 MB of storage and a software-defined radio core that runs up to 1.6 GHz. It is the only chip on our bench right now.</p>
       <div class="hero-actions">
         <a href="samples.html" class="btn primary">Request a sample →</a>
-        <a href="parts.html" class="btn">See shipping parts</a>
+        <a href="story.html" class="btn">Read the garage log</a>
       </div>
     </div>
   </section>
@@ -60,7 +59,7 @@
           <p class="label">Target specs</p>
           <h2>The numbers</h2>
         </div>
-        <p>These are the specs we are designing to. They can still move while the silicon is in bring-up, and we publish updates as they land.</p>
+        <p>These are the specs we are designing to. They can still move while the chip is in mask synthesis, and we publish updates as they land.</p>
       </div>
 
       <div class="spec-grid">
@@ -69,7 +68,7 @@
         <div class="spec-card"><span>RAM</span><b>16 MB</b><small>Working memory for models, buffers and full-frame data.</small></div>
         <div class="spec-card"><span>Storage</span><b>30 MB</b><small>On-die non-volatile storage for firmware and assets.</small></div>
         <div class="spec-card"><span>Radio</span><b>SDR core to 1.6 GHz</b><small>Software-defined radio core clocking up to 1.6 GHz.</small></div>
-        <div class="spec-card"><span>Status</span><b>In development</b><small>Bring-up. Samples TBA.</small></div>
+        <div class="spec-card"><span>Status</span><b>Mask synthesis</b><small>Tapeout next. Samples after silicon.</small></div>
       </div>
     </div>
   </section>
@@ -115,17 +114,17 @@
           <p class="label">Bench status</p>
           <h2>Where we are</h2>
         </div>
-        <p>Honest numbers, updated as the chip moves. Right now it lives on the bench, not in a reel.</p>
+        <p>Honest numbers, updated as the chip moves. The design is locked and the masks are being synthesized right now.</p>
       </div>
 
       <div class="teaser-grid">
         <article class="proj solo">
           <span class="tape">TOP PRIORITY</span>
           <span class="proj-code">PRJ-12 · "Yellow 1"</span>
-          <h3>Bring-up in progress</h3>
-          <p>Schematic, layout and bring-up all happen on our own bench. The core complex is up and the TPUs and SDR block are next in line for characterization.</p>
-          <div class="stage"><span>Stage: silicon bring-up</span><span data-pct="64">0%</span></div>
-          <div class="bar"><i data-w="64"></i></div>
+          <h3>Mask synthesis in progress</h3>
+          <p>RTL is frozen and physical design is done. We are generating the masks now — the last step before tapeout. This is the only chip in the pipeline.</p>
+          <div class="stage"><span>Stage: mask synthesis</span><span data-pct="78">0%</span></div>
+          <div class="bar"><i data-w="78"></i></div>
         </article>
 
         <ul class="highlights">
@@ -144,7 +143,7 @@
       <div>
         <p class="label">Early access</p>
         <h2>Get on the Yellow 1 sample list.</h2>
-        <p>We send engineering samples, raw bench data and a dev board to a small group of builders every quarter.</p>
+        <p>We send engineering samples, raw bench data and a dev board to a small group of builders once the chip is back from the fab.</p>
       </div>
       <div class="join-action">
         <a class="btn primary" href="samples.html">Join the sample list →</a>
@@ -158,7 +157,7 @@
   <div class="wrap foot">
     <span>© <span id="year">2026</span> Bobo Semiconductor · Made with solder and stubbornness</span>
     <div class="foot-links">
-      <a href="index.html">Home</a><a href="yellow-1.html">Yellow 1</a><a href="parts.html">Parts</a><a href="story.html">Log</a><a href="samples.html">Samples</a>
+      <a href="index.html">Home</a><a href="yellow-1.html">Yellow 1</a><a href="story.html">Log</a><a href="samples.html">Samples</a>
       <button class="theme-btn" id="themeBtn" type="button">Lights: auto</button>
     </div>
   </div>

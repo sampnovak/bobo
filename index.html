@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bobo Semiconductor — Chips built in a garage</title>
-<meta name="description" content="Bobo Semiconductor — microcontrollers and power chips, built in a garage. Meet Yellow 1, our four-core RISC-V MCU in development.">
+<title>Bobo Semiconductor — Yellow 1, in mask synthesis</title>
+<meta name="description" content="Bobo Semiconductor builds one chip: Yellow 1, a four-core RISC-V MCU with three TPUs, 16 MB RAM, 30 MB storage and an SDR core up to 1.6 GHz. Currently in mask synthesis.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;800&family=JetBrains+Mono:wght@400;700&family=Permanent+Marker&display=swap">
@@ -32,7 +32,6 @@
     <nav class="nav" id="nav" aria-label="Main">
       <a href="index.html" class="active" aria-current="page">Home</a>
       <a href="yellow-1.html">Yellow 1</a>
-      <a href="parts.html">Parts Bin</a>
       <a href="story.html">Garage Log</a>
       <a href="samples.html" class="cta">Get Samples</a>
     </nav>
@@ -43,14 +42,14 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <div class="status-pill"><span class="dot"></span>Status: Yellow 1 in development — bench is hot</div>
-        <h1>One chip on the bench.<br>Our biggest <span class="hl">bet</span> yet.</h1>
-        <p class="hero-lede">Bobo makes microcontrollers and power chips for people who build things. Right now the whole team is heads-down on <strong>Yellow 1</strong> — a four-core RISC-V MCU with three TPUs and an SDR core.</p>
+        <div class="status-pill"><span class="dot"></span>Status: mask synthesis — tapeout next</div>
+        <h1>One chip. <span class="hl">Yellow 1.</span><br>Nothing else on the bench.</h1>
+        <p class="hero-lede">Bobo builds one microcontroller at a time, and right now that is <strong>Yellow 1</strong> — four RISC-V cores, three TPUs, 16 MB of RAM, 30 MB of storage and an SDR core up to 1.6 GHz.</p>
         <div class="hero-actions">
           <a href="yellow-1.html" class="btn primary">Meet the Yellow 1 →</a>
-          <a href="parts.html" class="btn">Browse parts</a>
+          <a href="samples.html" class="btn">Get samples</a>
         </div>
-        <span class="hand-note">↖ the SDR core is at 1.6 GHz and climbing</span>
+        <span class="hand-note">↖ masks are being synthesized right now</span>
       </div>
 
       <div class="scope" aria-label="Live bench oscilloscope showing a test signal">
@@ -68,7 +67,7 @@
 
   <div class="ticker" aria-hidden="true">
     <div class="ticker-track" id="ticker">
-      <span>Yellow 1 in development</span><span>4× RISC-V cores</span><span>3 TPUs</span><span>16 MB RAM</span><span>30 MB storage</span><span>SDR core to 1.6 GHz</span><span>Built in Budapest garage #3</span>
+      <span>Yellow 1 · mask synthesis</span><span>4× RISC-V cores</span><span>3 TPUs</span><span>16 MB RAM</span><span>30 MB storage</span><span>SDR core to 1.6 GHz</span><span>Built in Budapest garage #3</span>
     </div>
   </div>
 
@@ -76,20 +75,20 @@
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <p class="label">Currently on the bench</p>
+          <p class="label">The only chip we build</p>
           <h2>Yellow 1</h2>
         </div>
-        <p>This is the only chip in development right now. Everything else in the bin is finished and shipping — Yellow 1 gets all of the bench time.</p>
+        <p>Everything the garage has goes into this one die. The design is locked and the masks are being synthesized right now.</p>
       </div>
 
       <div class="teaser-grid">
         <article class="proj solo">
           <span class="tape">TOP PRIORITY</span>
-          <span class="proj-code">PRJ-12 · "Yellow 1"</span>
+          <span class="proj-code">PRJ-01 · "Yellow 1"</span>
           <h3>4-core RISC-V MCU with 3 TPUs</h3>
-          <p>Four RISC-V cores, three tensor processing units and 16 MB of RAM on one die, plus 30 MB of storage and an SDR core clocking up to 1.6 GHz. Still hand-built and very much on the bench.</p>
-          <div class="stage"><span>Stage: silicon bring-up</span><span data-pct="64">0%</span></div>
-          <div class="bar"><i data-w="64"></i></div>
+          <p>Four RISC-V cores, three tensor processing units and 16 MB of RAM on one die, plus 30 MB of storage and an SDR core clocking up to 1.6 GHz. One chip, no side projects.</p>
+          <div class="stage"><span>Stage: mask synthesis</span><span data-pct="78">0%</span></div>
+          <div class="bar"><i data-w="78"></i></div>
           <a class="btn primary proj-link" href="yellow-1.html">Full specs →</a>
         </article>
 
@@ -106,18 +105,23 @@
 
   <div class="hazard" aria-hidden="true"></div>
 
-  <section id="parts">
+  <section id="flow">
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <p class="label">What we make</p>
-          <h2>Parts Bin</h2>
+          <p class="label">Where the chip is</p>
+          <h2>Design flow</h2>
         </div>
-        <p>Microcontrollers and power chips you can order today, all characterized on our own bench before they go in a reel.</p>
+        <p>Yellow 1 is in mask synthesis. Tapeout is the next step; samples follow after silicon comes back.</p>
       </div>
 
-      <div class="bins" id="previewBins"></div>
-      <p class="more-link"><a class="btn" href="parts.html">See the whole parts bin →</a></p>
+      <ol class="flow">
+        <li class="done"><span class="step-no">Step 1</span><b>Architecture</b><small>Four RISC-V cores, three TPUs and the SDR core.</small></li>
+        <li class="done"><span class="step-no">Step 2</span><b>RTL &amp; verification</b><small>Full-chip simulation and sign-off.</small></li>
+        <li class="done"><span class="step-no">Step 3</span><b>Physical design</b><small>Layout, timing closure, DRC clean.</small></li>
+        <li class="current"><span class="step-no">Now · step 4</span><b>Mask synthesis</b><small>The masks are being generated right now.</small></li>
+        <li class="next"><span class="step-no">Next</span><b>Tapeout &amp; samples</b><small>Silicon comes back, then samples go out.</small></li>
+      </ol>
     </div>
   </section>
 
@@ -127,18 +131,17 @@
     <div class="wrap story-grid">
       <div class="story-copy">
         <p class="label">Where this started</p>
-        <h2>One garage, one probe station, too much coffee.</h2>
-        <p>Bobo started when two engineers got tired of waiting six months for parts. They bought a used probe station, cleared out a garage and started designing their own chips.</p>
-        <p>We still work that way. <strong>Every chip gets characterized on our own bench</strong> before it goes in a reel, and the people who designed it answer your support emails.</p>
-        <p>Small team, short feedback loops, and parts that do exactly what the datasheet says.</p>
+        <h2>One garage, one probe station, one chip.</h2>
+        <p>Bobo started when two engineers got tired of waiting six months for parts. They bought a used probe station, cleared out a garage and started designing their own silicon.</p>
+        <p>We still work that way. <strong>Every revision gets characterized on our own bench</strong>, and the people who designed the chip answer your support emails.</p>
+        <p>Small team, short feedback loops, and one chip that has to do exactly what the datasheet says.</p>
         <p class="more-link"><a class="btn" href="story.html">Read the garage log →</a></p>
       </div>
       <ol class="log">
         <li><time>2019</time><h3>Garage #3 opens</h3><p>Used probe station, a borrowed oscilloscope and a whiteboard full of block diagrams.</p></li>
-        <li><time>2021</time><h3>First tapeout</h3><p>It worked on the first spin, which nobody believed — least of all us.</p></li>
-        <li><time>2023</time><h3>BB-16 MCU ships</h3><p>Our first microcontroller. Over 400,000 units in thermostats and bike computers.</p></li>
-        <li><time>2025</time><h3>Power chips join the bin</h3><p>The BP-3 buck converter and BP-LDO line go into production.</p></li>
-        <li class="now"><time>Now</time><h3>Yellow 1 research mode</h3><p>Four cores, three TPUs and an SDR core. Engineering samples open to early partners.</p></li>
+        <li><time>Design</time><h3>Yellow 1 takes shape</h3><p>Four RISC-V cores, three TPUs and an SDR core, all on one die.</p></li>
+        <li class="now"><time>Now</time><h3>Mask synthesis</h3><p>Design is locked and the masks are being generated. Tapeout is next.</p></li>
+        <li><time>Next</time><h3>Tapeout and samples</h3><p>Silicon, bench characterization, then engineering samples to early partners.</p></li>
       </ol>
     </div>
   </section>
@@ -148,7 +151,7 @@
       <div>
         <p class="label">Early access</p>
         <h2>Want to test Yellow 1 before anyone else?</h2>
-        <p>Join the sample list. We send engineering samples, raw bench data and a dev board to a small group of builders every quarter.</p>
+        <p>Join the sample list. We send engineering samples, raw bench data and a dev board to a small group of builders when the silicon comes back.</p>
       </div>
       <div class="join-action">
         <a class="btn primary" href="samples.html">Join the sample list →</a>
@@ -162,7 +165,7 @@
   <div class="wrap foot">
     <span>© <span id="year">2026</span> Bobo Semiconductor · Made with solder and stubbornness</span>
     <div class="foot-links">
-      <a href="index.html">Home</a><a href="yellow-1.html">Yellow 1</a><a href="parts.html">Parts</a><a href="story.html">Log</a><a href="samples.html">Samples</a>
+      <a href="index.html">Home</a><a href="yellow-1.html">Yellow 1</a><a href="story.html">Log</a><a href="samples.html">Samples</a>
       <button class="theme-btn" id="themeBtn" type="button">Lights: auto</button>
     </div>
   </div>
