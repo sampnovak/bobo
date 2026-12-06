@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garage Log — Bobo Semiconductor</title>
+<meta name="description" content="How Bobo Semiconductor started in a garage and still characterizes every chip on its own bench.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;800&family=JetBrains+Mono:wght@400;700&family=Permanent+Marker&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Bobo Semiconductor home">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+          <line x1="13" y1="2" x2="13" y2="8"/><line x1="20" y1="2" x2="20" y2="8"/><line x1="27" y1="2" x2="27" y2="8"/>
+          <line x1="13" y1="32" x2="13" y2="38"/><line x1="20" y1="32" x2="20" y2="38"/><line x1="27" y1="32" x2="27" y2="38"/>
+          <line x1="2" y1="13" x2="8" y2="13"/><line x1="2" y1="20" x2="8" y2="20"/><line x1="2" y1="27" x2="8" y2="27"/>
+          <line x1="32" y1="13" x2="38" y2="13"/><line x1="32" y1="20" x2="38" y2="20"/><line x1="32" y1="27" x2="38" y2="27"/>
+        </g>
+        <rect x="8" y="8" width="24" height="24" rx="4" fill="var(--orange)" stroke="currentColor" stroke-width="2.5"/>
+        <circle cx="16" cy="18" r="2.6" fill="currentColor"/><circle cx="24" cy="18" r="2.6" fill="currentColor"/>
+        <path d="M15 24 q5 4 10 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-name">BOBO<small>Semiconductor</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="yellow-1.html">Yellow 1</a>
+      <a href="parts.html">Parts Bin</a>
+      <a href="story.html" class="active" aria-current="page">Garage Log</a>
+      <a href="samples.html" class="cta">Get Samples</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">Home</a> / Garage Log</p>
+      <h1>Garage Log</h1>
+      <p class="lede">One garage, one probe station, too much coffee. This is how Bobo got here — and why every chip still gets tested by the people who designed it.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap story-grid">
+      <div class="story-copy">
+        <p class="label">Where this started</p>
+        <h2>Six months of waiting was too long.</h2>
+        <p>Bobo started when two engineers got tired of waiting six months for parts. They bought a used probe station, cleared out a garage and started designing their own chips.</p>
+        <p>We still work that way. <strong>Every chip gets characterized on our own bench</strong> before it goes in a reel, and the people who designed it answer your support emails.</p>
+        <p>Small team, short feedback loops, and parts that do exactly what the datasheet says. Yellow 1 is the biggest thing we have ever tried to build — four cores, three TPUs and a radio, all on one die.</p>
+        <p class="more-link"><a class="btn primary" href="yellow-1.html">Meet the Yellow 1 →</a></p>
+      </div>
+
+      <ol class="log">
+        <li><time>2019</time><h3>Garage #3 opens</h3><p>Used probe station, a borrowed oscilloscope and a whiteboard full of block diagrams.</p></li>
+        <li><time>2021</time><h3>First tapeout</h3><p>It worked on the first spin, which nobody believed — least of all us.</p></li>
+        <li><time>2023</time><h3>BB-16 MCU ships</h3><p>Our first microcontroller. Over 400,000 units in thermostats and bike computers.</p></li>
+        <li><time>2025</time><h3>Power chips join the bin</h3><p>The BP-3 buck converter and BP-LDO line go into production.</p></li>
+        <li class="now"><time>Now</time><h3>Yellow 1 research mode</h3><p>Four cores, three TPUs and an SDR core up to 1.6 GHz. Engineering samples open to early partners.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <div class="hazard" aria-hidden="true"></div>
+
+  <section class="join" id="join">
+    <div class="wrap join-card">
+      <div>
+        <p class="label">Early access</p>
+        <h2>Build along with us.</h2>
+        <p>Join the sample list and we will send Yellow 1 engineering samples, raw bench data and a dev board when they are ready.</p>
+      </div>
+      <div class="join-action">
+        <a class="btn primary" href="samples.html">Join the sample list →</a>
+        <span class="hand-note">bring your own coffee</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year">2026</span> Bobo Semiconductor · Made with solder and stubbornness</span>
+    <div class="foot-links">
+      <a href="index.html">Home</a><a href="yellow-1.html">Yellow 1</a><a href="parts.html">Parts</a><a href="story.html">Log</a><a href="samples.html">Samples</a>
+      <button class="theme-btn" id="themeBtn" type="button">Lights: auto</button>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

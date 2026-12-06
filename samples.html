@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get Samples — Bobo Semiconductor</title>
+<meta name="description" content="Join the Bobo Semiconductor sample list for Yellow 1 and shipping chips.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;800&family=JetBrains+Mono:wght@400;700&family=Permanent+Marker&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Bobo Semiconductor home">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+          <line x1="13" y1="2" x2="13" y2="8"/><line x1="20" y1="2" x2="20" y2="8"/><line x1="27" y1="2" x2="27" y2="8"/>
+          <line x1="13" y1="32" x2="13" y2="38"/><line x1="20" y1="32" x2="20" y2="38"/><line x1="27" y1="32" x2="27" y2="38"/>
+          <line x1="2" y1="13" x2="8" y2="13"/><line x1="2" y1="20" x2="8" y2="20"/><line x1="2" y1="27" x2="8" y2="27"/>
+          <line x1="32" y1="13" x2="38" y2="13"/><line x1="32" y1="20" x2="38" y2="20"/><line x1="32" y1="27" x2="38" y2="27"/>
+        </g>
+        <rect x="8" y="8" width="24" height="24" rx="4" fill="var(--orange)" stroke="currentColor" stroke-width="2.5"/>
+        <circle cx="16" cy="18" r="2.6" fill="currentColor"/><circle cx="24" cy="18" r="2.6" fill="currentColor"/>
+        <path d="M15 24 q5 4 10 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-name">BOBO<small>Semiconductor</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="yellow-1.html">Yellow 1</a>
+      <a href="parts.html">Parts Bin</a>
+      <a href="story.html">Garage Log</a>
+      <a href="samples.html" class="cta active" aria-current="page">Get Samples</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">Home</a> / Get Samples</p>
+      <h1>Get Samples</h1>
+      <p class="lede">Tell us what you are building and which chip you want on the bench. Yellow 1 is in development, so its samples ship later than the rest.</p>
+    </div>
+  </section>
+
+  <section class="join" id="join">
+    <div class="wrap join-card">
+      <div>
+        <p class="label">Early access</p>
+        <h2>Join the sample list.</h2>
+        <p>We send engineering samples, raw bench data and a dev board to a small group of builders every quarter. No marketing email, ever.</p>
+      </div>
+      <form class="form" id="sampleForm" novalidate>
+        <div class="field">
+          <label for="f-name">Your name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Ada Kovács">
+        </div>
+        <div class="field">
+          <label for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" placeholder="ada@workshop.io">
+        </div>
+        <div class="field">
+          <label for="f-chip">Most interested in</label>
+          <select id="f-chip" name="chip">
+            <option value="Yellow 1">Yellow 1 — 4-core RISC-V MCU</option>
+            <option value="BB-16">BB-16 16-bit MCU</option>
+            <option value="BB-32L">BB-32L RISC-V MCU with BLE</option>
+            <option value="BP-3">BP-3 buck converter</option>
+            <option value="BP-LDO">BP-LDO low-noise regulator</option>
+            <option value="any">Surprise me</option>
+          </select>
+        </div>
+        <button type="submit" class="btn">Join the sample list</button>
+        <p class="form-msg" id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year">2026</span> Bobo Semiconductor · Made with solder and stubbornness</span>
+    <div class="foot-links">
+      <a href="index.html">Home</a><a href="yellow-1.html">Yellow 1</a><a href="parts.html">Parts</a><a href="story.html">Log</a><a href="samples.html">Samples</a>
+      <button class="theme-btn" id="themeBtn" type="button">Lights: auto</button>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

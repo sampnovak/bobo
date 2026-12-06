@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parts Bin — Bobo Semiconductor</title>
+<meta name="description" content="Bobo Semiconductor parts bin: shipping RISC-V microcontrollers and power chips.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;800&family=JetBrains+Mono:wght@400;700&family=Permanent+Marker&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Bobo Semiconductor home">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+          <line x1="13" y1="2" x2="13" y2="8"/><line x1="20" y1="2" x2="20" y2="8"/><line x1="27" y1="2" x2="27" y2="8"/>
+          <line x1="13" y1="32" x2="13" y2="38"/><line x1="20" y1="32" x2="20" y2="38"/><line x1="27" y1="32" x2="27" y2="38"/>
+          <line x1="2" y1="13" x2="8" y2="13"/><line x1="2" y1="20" x2="8" y2="20"/><line x1="2" y1="27" x2="8" y2="27"/>
+          <line x1="32" y1="13" x2="38" y2="13"/><line x1="32" y1="20" x2="38" y2="20"/><line x1="32" y1="27" x2="38" y2="27"/>
+        </g>
+        <rect x="8" y="8" width="24" height="24" rx="4" fill="var(--orange)" stroke="currentColor" stroke-width="2.5"/>
+        <circle cx="16" cy="18" r="2.6" fill="currentColor"/><circle cx="24" cy="18" r="2.6" fill="currentColor"/>
+        <path d="M15 24 q5 4 10 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-name">BOBO<small>Semiconductor</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="yellow-1.html">Yellow 1</a>
+      <a href="parts.html" class="active" aria-current="page">Parts Bin</a>
+      <a href="story.html">Garage Log</a>
+      <a href="samples.html" class="cta">Get Samples</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">Home</a> / Parts Bin</p>
+      <h1>Parts Bin</h1>
+      <p class="lede">Microcontrollers and power chips you can order today. Yellow 1 is still in development, so it has its own page.</p>
+      <div class="hero-actions">
+        <a href="yellow-1.html" class="btn primary">See the Yellow 1 →</a>
+        <a href="samples.html" class="btn">Get samples</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="tabs" role="tablist" aria-label="Filter parts">
+        <button class="tab" role="tab" aria-selected="true" data-filter="all" id="tab-all">All parts</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="mcu" id="tab-mcu">MCUs</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="power" id="tab-power">Power &amp; analog</button>
+      </div>
+
+      <div class="bins" id="bins"></div>
+      <p class="bin-note">Looking for Yellow 1? <a href="yellow-1.html">Read the development page →</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year">2026</span> Bobo Semiconductor · Made with solder and stubbornness</span>
+    <div class="foot-links">
+      <a href="index.html">Home</a><a href="yellow-1.html">Yellow 1</a><a href="parts.html">Parts</a><a href="story.html">Log</a><a href="samples.html">Samples</a>
+      <button class="theme-btn" id="themeBtn" type="button">Lights: auto</button>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

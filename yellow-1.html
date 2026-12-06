@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yellow 1 — Bobo Semiconductor</title>
+<meta name="description" content="Yellow 1: a four-core RISC-V microcontroller with three TPUs, 16 MB RAM, 30 MB storage and an SDR core up to 1.6 GHz. In development at Bobo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;800&family=JetBrains+Mono:wght@400;700&family=Permanent+Marker&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Bobo Semiconductor home">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+          <line x1="13" y1="2" x2="13" y2="8"/><line x1="20" y1="2" x2="20" y2="8"/><line x1="27" y1="2" x2="27" y2="8"/>
+          <line x1="13" y1="32" x2="13" y2="38"/><line x1="20" y1="32" x2="20" y2="38"/><line x1="27" y1="32" x2="27" y2="38"/>
+          <line x1="2" y1="13" x2="8" y2="13"/><line x1="2" y1="20" x2="8" y2="20"/><line x1="2" y1="27" x2="8" y2="27"/>
+          <line x1="32" y1="13" x2="38" y2="13"/><line x1="32" y1="20" x2="38" y2="20"/><line x1="32" y1="27" x2="38" y2="27"/>
+        </g>
+        <rect x="8" y="8" width="24" height="24" rx="4" fill="var(--orange)" stroke="currentColor" stroke-width="2.5"/>
+        <circle cx="16" cy="18" r="2.6" fill="currentColor"/><circle cx="24" cy="18" r="2.6" fill="currentColor"/>
+        <path d="M15 24 q5 4 10 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-name">BOBO<small>Semiconductor</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="yellow-1.html" class="active" aria-current="page">Yellow 1</a>
+      <a href="parts.html">Parts Bin</a>
+      <a href="story.html">Garage Log</a>
+      <a href="samples.html" class="cta">Get Samples</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">Home</a> / Yellow 1</p>
+      <div class="status-pill"><span class="dot"></span>In development — silicon bring-up</div>
+      <h1>Yellow 1</h1>
+      <p class="lede">Our next microcontroller: four RISC-V cores, three TPUs, 16 MB of RAM, 30 MB of storage and a software-defined radio core that runs up to 1.6 GHz. It is the only chip on our bench right now.</p>
+      <div class="hero-actions">
+        <a href="samples.html" class="btn primary">Request a sample →</a>
+        <a href="parts.html" class="btn">See shipping parts</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="label">Target specs</p>
+          <h2>The numbers</h2>
+        </div>
+        <p>These are the specs we are designing to. They can still move while the silicon is in bring-up, and we publish updates as they land.</p>
+      </div>
+
+      <div class="spec-grid">
+        <div class="spec-card"><span>CPU</span><b>4× RISC-V cores</b><small>Four general-purpose cores on one die.</small></div>
+        <div class="spec-card"><span>AI</span><b>3 TPUs</b><small>Three tensor processing units for on-device inference.</small></div>
+        <div class="spec-card"><span>RAM</span><b>16 MB</b><small>Working memory for models, buffers and full-frame data.</small></div>
+        <div class="spec-card"><span>Storage</span><b>30 MB</b><small>On-die non-volatile storage for firmware and assets.</small></div>
+        <div class="spec-card"><span>Radio</span><b>SDR core to 1.6 GHz</b><small>Software-defined radio core clocking up to 1.6 GHz.</small></div>
+        <div class="spec-card"><span>Status</span><b>In development</b><small>Bring-up. Samples TBA.</small></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="hazard" aria-hidden="true"></div>
+
+  <section class="lab">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="label">Block diagram</p>
+          <h2>How it fits together</h2>
+        </div>
+        <p>A shared system bus ties the four RISC-V cores and three TPUs to the memory, storage and SDR core.</p>
+      </div>
+
+      <div class="block-diagram" role="img" aria-label="Yellow 1 block diagram: four RISC-V cores and three TPUs above a system bus, with 16 megabytes of RAM, 30 megabytes of storage and an SDR core up to 1.6 gigahertz below it.">
+        <div class="bd-row">
+          <div class="bd-box"><span>Core 0</span><b>RISC-V</b></div>
+          <div class="bd-box"><span>Core 1</span><b>RISC-V</b></div>
+          <div class="bd-box"><span>Core 2</span><b>RISC-V</b></div>
+          <div class="bd-box"><span>Core 3</span><b>RISC-V</b></div>
+        </div>
+        <div class="bd-row three">
+          <div class="bd-box accent"><span>TPU 0</span><b>Tensor</b></div>
+          <div class="bd-box accent"><span>TPU 1</span><b>Tensor</b></div>
+          <div class="bd-box accent"><span>TPU 2</span><b>Tensor</b></div>
+        </div>
+        <div class="bd-bus">System bus</div>
+        <div class="bd-row three">
+          <div class="bd-box"><span>RAM</span><b>16 MB</b></div>
+          <div class="bd-box"><span>Storage</span><b>30 MB</b></div>
+          <div class="bd-box special"><span>Radio</span><b>SDR ≤ 1.6 GHz</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="label">Bench status</p>
+          <h2>Where we are</h2>
+        </div>
+        <p>Honest numbers, updated as the chip moves. Right now it lives on the bench, not in a reel.</p>
+      </div>
+
+      <div class="teaser-grid">
+        <article class="proj solo">
+          <span class="tape">TOP PRIORITY</span>
+          <span class="proj-code">PRJ-12 · "Yellow 1"</span>
+          <h3>Bring-up in progress</h3>
+          <p>Schematic, layout and bring-up all happen on our own bench. The core complex is up and the TPUs and SDR block are next in line for characterization.</p>
+          <div class="stage"><span>Stage: silicon bring-up</span><span data-pct="64">0%</span></div>
+          <div class="bar"><i data-w="64"></i></div>
+        </article>
+
+        <ul class="highlights">
+          <li><span>CPU</span><b>4× RISC-V</b></li>
+          <li><span>AI</span><b>3 TPUs</b></li>
+          <li><span>RAM</span><b>16 MB</b></li>
+          <li><span>Storage</span><b>30 MB</b></li>
+          <li><span>Radio</span><b>SDR ≤ 1.6 GHz</b></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="join" id="join">
+    <div class="wrap join-card">
+      <div>
+        <p class="label">Early access</p>
+        <h2>Get on the Yellow 1 sample list.</h2>
+        <p>We send engineering samples, raw bench data and a dev board to a small group of builders every quarter.</p>
+      </div>
+      <div class="join-action">
+        <a class="btn primary" href="samples.html">Join the sample list →</a>
+        <span class="hand-note">you'll get the datasheet with pencil marks</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year">2026</span> Bobo Semiconductor · Made with solder and stubbornness</span>
+    <div class="foot-links">
+      <a href="index.html">Home</a><a href="yellow-1.html">Yellow 1</a><a href="parts.html">Parts</a><a href="story.html">Log</a><a href="samples.html">Samples</a>
+      <button class="theme-btn" id="themeBtn" type="button">Lights: auto</button>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
